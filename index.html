@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超凡影业精选片段·个人空间 | 影视片段分享与作品档案</title>
+<meta name="description" content="超凡影业精选片段的个人空间，汇集超凡影业精选片段作品档案、幕后花絮、观众点评与片单推荐，记录影像创作者与观众共同收藏的精彩时刻。">
+<meta name="keywords" content="超凡影业精选片段,个人空间,影视片段,作品档案,幕后花絮,片单推荐">
+<meta name="author" content="超凡影业精选片段的个人空间">
+<meta property="og:title" content="超凡影业精选片段 - 个人空间">
+<meta property="og:description" content="汇集超凡影业精选片段的作品档案、幕后故事与观众收藏笔记。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/space">
+<style>
+:root{
+  --ink:#121a2b;
+  --ink-soft:#3c4a66;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#2f4bd8;
+  --brand-deep:#1d2f9e;
+  --accent:#f2a03d;
+  --accent-soft:#fdf0dd;
+  --line:#dfe4f0;
+  --shadow:0 10px 30px rgba(18,26,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px;}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.02rem;color:var(--ink);}
+.brand:hover{text-decoration:none;}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#6d7ef0 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:.5px;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+}
+.nav a:hover,.nav a:focus{background:#eef1fb;color:var(--brand-deep);text-decoration:none;}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 12% -10%,rgba(47,75,216,.22),transparent 60%),
+    radial-gradient(900px 380px at 92% 0%,rgba(242,160,61,.25),transparent 62%),
+    linear-gradient(180deg,#fbfcff,#eef2fc);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);color:var(--ink);}
+.hero h1 span{color:var(--brand-deep);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:44ch;}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .9rem;font-size:.85rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:0 3px 12px rgba(47,75,216,.08);margin-bottom:1rem;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.68rem 1.15rem;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,75,216,.28);}
+.btn-primary:hover{background:var(--brand-deep);}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff;
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  display:flex;align-items:center;gap:.55rem;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem;}
+
+/* Sections */
+.section{padding:3.2rem 0;}
+.section-head{max-width:66ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.section.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:start;}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;}
+.stat{
+  background:linear-gradient(150deg,#f7f9ff,#eef2fd);border:1px solid var(--line);
+  border-radius:14px;padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#5a421f;font-size:.95rem;
+}
+
+/* Collections / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.18s ease;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px;}
+.search-wrap input{
+  width:100%;padding:.6rem 2.4rem .6rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.93rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,75,216,.14);}
+.search-wrap .hint{
+  position:absolute;right:.75rem;top:50%;transform:translateY(-50%);
+  font-size:.75rem;color:#8a94ab;
+}
+.search-feedback{font-size:.86rem;color:var(--ink-soft);margin:-.4rem 0 1rem;}
+.search-feedback b{color:var(--brand-deep);}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;cursor:pointer;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,26,43,.13);}
+.card figure{margin:0;overflow:hidden;background:#e8ecf6;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover figure img{transform:scale(1.045);}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;}
+.chip{background:#eef1fb;color:var(--brand-deep);border-radius:999px;padding:.12rem .6rem;font-weight:600;}
+.chip.gold{background:var(--accent-soft);color:#7a5215;}
+.card h3{margin:0;font-size:1.06rem;}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .65rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.16s ease;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.active{background:#fff2f0;border-color:#e0644f;color:#c2402a;font-weight:600;}
+.mini-btn.liked{background:#eef1fb;border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px dashed #ccd5ea;}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.4rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e6ebfb;
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.06em;}
+.timeline strong{display:block;margin:.1rem 0 .2rem;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* Notes + comments */
+.notes-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+.note{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.note:nth-child(even){border-left-color:var(--accent);}
+.note h3{font-size:1.02rem;margin-bottom:.35rem;}
+.note p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.note .who{display:block;margin-top:.6rem;font-size:.8rem;color:#7b879f;}
+
+.comments-wrap{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);}
+.comment-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem;}
+.comment-list li{display:flex;gap:.8rem;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:700;color:#fff;font-size:.9rem;background:linear-gradient(135deg,var(--brand),#6d7ef0);
+}
+.comment-list li:nth-child(2n) .avatar{background:linear-gradient(135deg,#e08c2a,var(--accent));}
+.comment-body{font-size:.92rem;}
+.comment-body b{font-size:.9rem;color:var(--ink);}
+.comment-body p{margin:.1rem 0 0;color:var(--ink-soft);}
+.comment-actions{display:flex;gap:.5rem;margin-top:.35rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:920px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+details[open]{border-color:#b9c5ee;box-shadow:var(--shadow);}
+details summary{
+  cursor:pointer;font-weight:600;font-size:1rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;}
+details[open] summary::after{content:"－";}
+details p{margin:.75rem 0 0;font-size:.94rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1d2f9e,#2f4bd8 55%,#5468e0);
+  color:#fff;border-radius:22px;padding:2.2rem 1.8rem;text-align:center;
+  box-shadow:0 20px 45px rgba(29,47,158,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#dde3ff;max-width:60ch;margin-inline:auto;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta .btn-primary:hover{background:var(--accent-soft);}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta .btn-ghost:hover{color:#fff;border-color:#fff;background:rgba(255,255,255,.12);}
+
+/* Footer */
+.site-footer{background:#121a2b;color:#b9c2d6;padding:2.6rem 0 1.4rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer a{color:#c7d0e6;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8e99b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#121a2b;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s ease;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,18,32,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:120;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal-box h2{margin-top:0;font-size:1.25rem;}
+.modal-box p,.modal-box li{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  float:right;border:none;background:#eef1fb;color:var(--ink);border-radius:9px;
+  width:34px;height:34px;font-size:1rem;cursor:pointer;
+}
+.modal-close:hover{background:#e0e6f9;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0;}
+  .hero-figure{order:-1;}
+  .about-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem .9rem 1rem;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.7rem .8rem;font-size:1rem;}
+  .header-inner{position:relative;}
+  .cards{grid-template-columns:1fr;}
+  .notes-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .section{padding:2.3rem 0;}
+  .cta{padding:1.7rem 1.2rem;border-radius:18px;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-wrap{max-width:none;}
+  .quote{font-size:.9rem;}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .card-foot{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">超</span>
+      <span>超凡影业精选片段</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">个人空间</a></li>
+        <li><a href="#about">空间简介</a></li>
+        <li><a href="#works">精选片段</a></li>
+        <li><a href="#notes">观影手记</a></li>
+        <li><a href="#timeline">更新轨迹</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="tagline"><span class="dot" aria-hidden="true"></span>个人空间 · 影像收藏档案</span>
+        <h1 id="hero-title">超凡影业精选片段的个人空间</h1>
+        <p class="lead">这里是一处安静的放映室：把超凡影业精选片段按主题、情绪与镜头语言重新整理，记录每一段值得反复回看的画面，也记录观众与创作者在光影之间留下的真实回声。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选片段</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本空间</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="放映厅内亮起的电影银幕与整齐座椅，呼应超凡影业精选片段的观影氛围">
+        <figcaption class="hero-badge">
+          <span aria-hidden="true" class="dot"></span>
+          <span><strong>218 段</strong>已整理片段</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Space Profile</p>
+        <h2 id="about-title">关于这个个人空间</h2>
+        <p>超凡影业精选片段的个人空间不是一个单纯的片库，而是一份长期维护的观察笔记。这里把短片、剧集段落、幕后纪实与镜头试验放在同一条时间线上，让每一次点开都有上下文。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>我们如何整理片段</h3>
+          <p>每一条超凡影业精选片段都会标注来源类型、镜头重点与适合观看的场景。整理标准并不追求数量，而是关注片段能否独立成立：一个三分钟的段落，是否拥有自己的呼吸、转折与余味。</p>
+          <p>空间主人长期从事影像内容编辑，习惯在观看后立刻写下三行笔记：这一镜讲了什么、为什么有效、如果重剪会怎么改。这些笔记被保留下来说明，也让后来的观众能在同一段画面前找到更多入口。</p>
+          <blockquote class="quote">“好的片段不必解释自己，它只需要被放在合适的位置，让人恰好遇见。”</blockquote>
+        </div>
+        <div class="stats" aria-label="空间数据概览">
+          <div class="stat"><b>218</b><span>精选片段条目</span></div>
+          <div class="stat"><b>46</b><span>幕后纪实记录</span></div>
+          <div class="stat"><b>1.9 万</b><span>累计观看次数</span></div>
+          <div class="stat"><b>312</b><span>观众收藏笔记</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section alt" id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Selected Clips</p>
+        <h2 id="works-title">超凡影业精选片段片单</h2>
+        <p>按主题浏览，也可以直接输入关键词筛选。收藏与喜欢会即时记录在当前页面，方便下次回来继续看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="片段分类筛选">
+          <button class="tab" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tab" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="tab" type="button" data-tag="纪实" aria-pressed="false">纪实</button>
+          <button class="tab" type="button" data-tag="镜头实验" aria-pressed="false">镜头实验</button>
+          <button class="tab" type="button" data-tag="幕后" aria-pressed="false">幕后</button>
+        </div>
+        <div class="search-wrap">
+          <label class="sr-only" for="clipSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索片段</label>
+          <input id="clipSearch" type="search" placeholder="搜索片段标题或关键词…" autocomplete="off">
+          <span class="hint" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+      <p class="search-feedback" id="searchFeedback" aria-live="polite">当前展示 <b>6</b> 条精选片段。</p>
+
+      <div class="cards" id="cardsGrid">
+        <article class="card" data-tag="剧情" data-title="雨夜末班车 站台独白 城市夜景 长镜头">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="雨夜站台灯光下的空镜，对应超凡影业精选片段《雨夜末班车》的独白场景" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">剧情</span><span class="chip gold">情绪长镜</span></div>
+            <h3>雨夜末班车：站台独白</h3>
+            <p>一段四分十二秒的长镜头，人物始终未离开画面，观众却跟着视线走完了整段告别。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="128">♡ 喜欢 <span class="like-num">128</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-title="片场清晨 幕后纪实 灯光组 工作日常">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="片场摄像机与灯光设备，对应超凡影业精选片段幕后纪实《片场清晨》" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">纪实</span><span class="chip gold">幕后</span></div>
+            <h3>片场清晨：灯光组的第一小时</h3>
+            <p>没有旁白的纪实段落，用环境声记录开机前的片场，把筹备的耐心拍成了主角。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="96">♡ 喜欢 <span class="like-num">96</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="镜头实验" data-title="镜像走廊 构图实验 反射 空间调度">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影院放映机光束穿过黑暗，对应超凡影业精选片段《镜像走廊》的反射构图实验" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">镜头实验</span><span class="chip gold">构图</span></div>
+            <h3>镜像走廊：反射里的第二个故事</h3>
+            <p>利用玻璃与水面反射完成的段落，主角与倒影始终错开半秒，形成轻微的时间差。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="174">♡ 喜欢 <span class="like-num">174</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="旧厂房对峙 群像戏 手持摄影 冲突">
+          <figure><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="昏暗厂房中的电影拍摄场景，对应超凡影业精选片段《旧厂房对峙》群像段落" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">剧情</span><span class="chip gold">群像</span></div>
+            <h3>旧厂房对峙：七个人的沉默</h3>
+            <p>手持镜头在人物之间缓慢游移，台词极少，却用站位的变化交代了全部关系。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="141">♡ 喜欢 <span class="like-num">141</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幕后" data-title="配乐棚夜谈 声音设计 混音 幕后记录">
+          <figure><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="录音棚调音台与监听音箱，对应超凡影业精选片段《配乐棚夜谈》声音设计记录" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">幕后</span><span class="chip gold">声音</span></div>
+            <h3>配乐棚夜谈：声音如何托住情绪</h3>
+            <p>一段关于低频与留白的讨论，解释了为什么有些画面需要安静，而不是更满的旋律。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="88">♡ 喜欢 <span class="like-num">88</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="镜头实验" data-title="一镜到底 天台 移动摄影 时间流逝">
+          <figure><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="黄昏天台上的摄影机与城市天际线，对应超凡影业精选片段《天台一镜》移动摄影试验" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">镜头实验</span><span class="chip gold">一镜</span></div>
+            <h3>天台一镜：从日落到夜色</h3>
+            <p>用一条连续运动完成时间跨度，摄影机绕行一圈，天空与人物心境同时换了一种颜色。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-count="205">♡ 喜欢 <span class="like-num">205</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section class="section" id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Viewing Notes</p>
+        <h2 id="notes-title">观影手记与片段解析</h2>
+        <p>同一段画面，在不同观众眼里会长出不同的枝节。以下手记来自空间主人和长期读者，记录片段被看见的瞬间。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <h3>为什么《雨夜末班车》适合放在深夜看</h3>
+          <p>这个片段的节奏刻意慢于常规剪辑，雨声几乎盖过对白。深夜观看时，环境噪音降低，观众更容易听见人物呼吸的间隙，也就更容易接受那份没有说出口的告别。</p>
+          <span class="who">—— 空间主人 · 片段整理笔记</span>
+        </article>
+        <article class="note">
+          <h3>群像戏的站位，也是一种剪辑</h3>
+          <p>《旧厂房对峙》没有使用快速切换，而是用人物在画面里的前后关系完成叙事。谁站在光里、谁被遮挡，观众其实在台词之前就已经读到答案。</p>
+          <span class="who">—— 读者投稿 · 影像观察</span>
+        </article>
+        <article class="note">
+          <h3>声音设计让空镜不再空</h3>
+          <p>在《配乐棚夜谈》里，制作团队反复讨论的不是旋律，而是“该保留多少环境声”。当音乐退后半步，画面里的空间反而变得更具体，这是超凡影业精选片段中常被忽略的细节。</p>
+          <span class="who">—— 声音方向 · 幕后整理</span>
+        </article>
+        <article class="note">
+          <h3>给第一次来这个空间的观众</h3>
+          <p>建议从片单前三条开始，先看画面再看解析。不必按顺序，也不必一次看完。片段的意义往往在离开页面之后才慢慢显影，欢迎把感受留在评论区。</p>
+          <span class="who">—— 空间向导</span>
+        </article>
+      </div>
+
+      <div class="comments-wrap">
+        <div class="comment-head">
+          <h3 style="margin:0;">观众留言</h3>
+          <button class="mini-btn" type="button" id="showAuthor">查看空间作者信息</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li>
+            <span class="avatar" aria-hidden="true">林</span>
+            <div class="comment-body">
+              <b>林间放映员</b>
+              <p>《天台一镜》的光线变化太舒服了，看到一半才发现自己屏住了呼吸。</p>
+              <div class="comment-actions">
+                <button class="mini-btn like-btn" type="button" data-count="34">♡ 喜欢 <span class="like-num">34</span></button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="avatar" aria-hidden="true">周</span>
+            <div class="comment-body">
+              <b>周末看片会</b>
+              <p>希望以后能多整理一些声音方向的幕后，超凡影业精选片段里这一块资料确实少见。</p>
+              <div class="comment-actions">
+                <button class="mini-btn like-btn" type="button" data-count="21">♡ 喜欢 <span class="like-num">21</span></button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div class="comment-body">
+              <b>陈年胶片</b>
+              <p>收藏了两条，页面上的收藏状态会保留，这个小细节很贴心。</p>
+              <div class="comment-actions">
+                <button class="mini-btn like-btn" type="button" data-count="17">♡ 喜欢 <span class="like-num">17</span></button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section alt" id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Activity Log</p>
+        <h2 id="timeline-title">空间更新轨迹</h2>
+        <p>片单与手记持续更新，以下为近期整理记录，方便老读者快速了解新变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 · 11 · 28</time>
+          <strong>新增「镜头实验」分类</strong>
+          <p>把反射构图、运动长镜与非常规视角的片段单独归档，首批收录 12 条。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-16">2026 · 11 · 16</time>
+          <strong>发布《天台一镜》解析手记</strong>
+          <p>补充了光线时间表与移动轨迹示意图，说明这条片段为何能在一个镜头里完成昼夜过渡。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 · 10 · 30</time>
+          <strong>声音幕后专题上线</strong>
+          <p>整理配乐、混音与环境声采集的工作记录，回应观众对超凡影业精选片段幕后内容的关注。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 · 10 · 08</time>
+          <strong>读者投稿通道开启</strong>
+          <p>欢迎提交片段推荐与观后感，经整理后可在「观影手记」板块与更多观众见面。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于浏览、收藏与投稿的说明，先看看这里能不能解答你的疑问。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这个个人空间与超凡影业精选片段是什么关系？</summary>
+          <p>这是一个由影像编辑长期维护的个人收藏空间，围绕超凡影业精选片段做整理、解析与观感记录，内容以观赏与学习为目的，不代表官方发布渠道。</p>
+        </details>
+        <details>
+          <summary>收藏和喜欢会保存吗？</summary>
+          <p>当前页面会即时反馈收藏与喜欢的状态变化，刷新后可能需要重新标记。我们正在评估更稳定的本地保存方式，后续会更方便回访。</p>
+        </details>
+        <details>
+          <summary>可以推荐自己的片段或投稿手记吗？</summary>
+          <p>可以。点击页面底部的投稿入口留下简要说明即可，我们会优先关注有明确镜头观察、且与片段内容相关的文字。</p>
+        </details>
+        <details>
+          <summary>为什么有些片段没有完整对白？</summary>
+          <p>部分精选片段本身以视觉与声音为主，删减对白是为了保留情绪空间。相关背景会在观影手记中补充说明。</p>
+        </details>
+        <details>
+          <summary>如何快速找到感兴趣的片段？</summary>
+          <p>使用片单上方的分类按钮或搜索框，输入标题关键词、镜头类型都能即时筛选，结果数量会同步提示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contact-title">把你的片段记忆留在这里</h2>
+        <p>如果你也有一段反复回看的画面，欢迎通过投稿入口分享。带上片名、时间点与一句观感，我们会在整理后放进这个持续生长的个人空间。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" type="button" id="submitBtn">进入投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制空间链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>超凡影业精选片段的个人空间</h3>
+        <p style="font-size:.9rem;">一处围绕超凡影业精选片段建立的个人收藏与解析空间，记录镜头、声音与观众之间的往复。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">空间简介</a></li>
+          <li><a href="#works">精选片段片单</a></li>
+          <li><a href="#notes">观影手记</a></li>
+          <li><a href="#timeline">更新轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#works">分类筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 超凡影业精选片段的个人空间 · 内容仅供观赏与交流</span>
+      <span>片段整理与手记持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="authorModal" aria-label="关闭">✕</button>
+    <h2 id="authorModalTitle">空间作者信息</h2>
+    <p>空间主人是一名影像内容编辑与片段整理者，长期关注镜头语言、声音设计与幕后制作流程。自 2023 年起持续维护超凡影业精选片段相关档案，习惯以三行笔记记录每次观看。</p>
+    <p>联系方式：<a href="mailto:space@example.com">space@example.com</a></p>
+    <p>投稿与合作建议请通过页面底部入口提交，我们会在整理后统一回复。</p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">✕</button>
+    <h2 id="submitModalTitle">投稿入口</h2>
+    <p>请准备以下信息：片段名称或来源、希望标注的时间点、一句观感说明，以及是否希望署名。</p>
+    <ul>
+      <li>推荐内容需与超凡影业精选片段相关。</li>
+      <li>文字建议 100 至 500 字，重点说明镜头观察。</li>
+      <li>投稿邮箱：<a href="mailto:submit@example.com">submit@example.com</a></li>
+    </ul>
+    <p style="margin-bottom:0;">提交后如被采用，会在「观影手记」板块更新，并保留投稿者署名。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "超凡影业精选片段的个人空间",
+  "alternateName": "超凡影业精选片段个人空间",
+  "url": "https://example.com/space",
+  "description": "超凡影业精选片段的个人空间，汇集片段档案、幕后纪实与观影手记。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "超凡影业精选片段空间主人"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "超凡影业精选片段的个人空间"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardsGrid .card'));
+  var searchInput = document.getElementById('clipSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === '全部' || card.getAttribute('data-tag') === activeTag;
+      var titleOk = !q || card.getAttribute('data-title').toLowerCase().indexOf(q) > -1 || card.querySelector('h3').textContent.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && titleOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var oldEmpty = document.querySelector('.empty');
+    if(oldEmpty) oldEmpty.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的片段，换个关键词或切换分类试试。';
+      document.getElementById('cardsGrid').appendChild(empty);
+    }
+    feedback.innerHTML = '当前展示 <b>' + shown + '</b> 条精选片段' + (q ? '，搜索词「' + q + '」' : '') + '。';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      activeTag = tab.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  document.getElementById('cardsGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    var favBtn = e.target.closest('.fav-btn');
+    if(likeBtn){
+      if(e.currentTarget !== likeBtn.parentNode) {/* noop */}
+      var num = likeBtn.querySelector('.like-num');
+      var count = parseInt(num.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      num.textContent = count;
+      likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    }
+    if(favBtn){
+      var on = favBtn.classList.toggle('active');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏：可回看本页状态' : '已从收藏移除');
+    }
+  });
+
+  document.getElementById('commentList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(!likeBtn) return;
+    var num = likeBtn.querySelector('.like-num');
+    var count = parseInt(num.textContent, 10);
+    var liked = likeBtn.classList.toggle('liked');
+    count = liked ? count + 1 : count - 1;
+    num.textContent = count;
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+  });
+
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var btn = m.querySelector('.modal-close');
+    if(btn) btn.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('open');
+  }
+  document.getElementById('showAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('open');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('空间链接已复制'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '超凡影业精选片段的个人空间',
+        text: '汇集超凡影业精选片段的作品档案、幕后故事与观众收藏笔记。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享提示：可复制本页链接发送给朋友');
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current.id){ a.setAttribute('aria-current','page'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
